@@ -1,0 +1,27 @@
+# Game functions replaced by host code in native/src/main.c, for Wii Music (USA, R64E01, revision 1). One "address name"
+# per line. Wii Music links a 2006 SDK, older than Resort's: the cache, memory and SDK functions were named with
+# Dolphin's signature database (scripts/dsy_names.py), the rest found from Resort's by matching function bodies
+# (scripts/port_addresses.py) and by hand (scripts/dolhunt.py). See docs/WII-MUSIC.md.
+8015B1DC __OSInitAudioSystem
+8015B3A4 __OSStopAudioSystem
+804DD20C OSReport
+8015D004 OSFatal
+801813A0 WUDInit
+800E8860 __AXOutInitDSP
+800EE92C GKI_getbuf
+800F6EDC BTA_HhSendData
+800F7080 BluetoothTick
+800E873C AICallbackWatch
+8011BAE0 DSPCheckMailToDSP
+8011BB14 DSPSendMailToDSP
+8015B484 DCInvalidateRange
+8015B4B0 DCFlushRange
+8015B4E0 DCStoreRange
+8015B510 DCFlushRangeNoSync
+8015B53C DCStoreRangeNoSync
+8015B568 DCZeroRange
+8015B594 ICInvalidateRange
+80005F34 memcpy
+8000A620 memmove
+80006284 memset
+8012D9B0 GXCopyTexWatch

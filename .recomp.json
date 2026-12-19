@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Wii Music",
+  "wikidata": "Q665790",
+  "system": "Wii",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "R64E01"
+  },
+  "project": "MusicRecomp",
+  "status": "released",
+  "targets": [
+    "Windows"
+  ],
+  "toolchain": "DolRecomp",
+  "approach": "Static recompilation built on the player's own PC from their own disc, with the aurora graphics layer",
+  "maintainers": [
+    {
+      "name": "Hottuck71",
+      "link": "https://github.com/Hottuck71"
+    }
+  ],
+  "notes": "Includes a setup launcher, Wii Remote and Nunchuk, Joy-Con and gamepad support, online play with friends, save import from a Wii or Dolphin, and texture and file mods. The lessons on all four kinds of instrument tried."
+}
